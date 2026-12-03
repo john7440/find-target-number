@@ -1,27 +1,16 @@
-# 🎮 Jeu de Devinette en Java
+# Jeu de devinette en Java
 
-Ce projet est un petit jeu console écrit en Java où le joueur doit deviner un nombre aléatoire entre 1 et 100.
-Le jeu donne des indices ("plus haut" ou "plus bas") et permet de rejouer autant de fois qu'on le souhaite.
+Petit jeu console : le programme tire un nombre entre 1 et 100, et le joueur essaie de le trouver. Après chaque proposition, le jeu indique si le nombre recherché est plus haut ou plus bas.
 
-### 🧠 Fonctionnalités
-- Génération **aléatoire** d'un **nombre entre 1 et 100**.
-- **Saisie interactive** via la console.
-- **Indications** pour guider le joueur.
-- **Compteur de tentatives**.
-- Option pour **rejouer** une nouvelle partie.
-- **Sortie propre** du programme à chaque étape.
+## Lancer le jeu
 
-### 🚀 Pour lancer le jeu
-1. S'assurer d'avoir java installé sur la machine.
-2. Compiler le fichier:
-   
-       javac Game.java
-3. Exécuter le jeu:
+Avec un JDK installé, depuis la racine du dépôt :
 
-        java Game
+```bash
+javac -encoding UTF-8 -d out src/Game.java
+java -cp out Game
+```
 
-### 📦 Structure du code
-- **Scanner** : lire les entrées utilisateur.
-- **Random** : pour générer le nombre cible.
-- Loop **do/while** : pour permettre plusieurs parties.
-- Loop **while** : pour gérer la logique du jeu.
+Saisir un nombre à chaque tour, ou `n` pour quitter. Quand le nombre est trouvé, le programme affiche le total de tentatives et propose de rejouer (`y` ou `n`). Les messages du jeu sont en anglais.
+
+La boucle de jeu, la lecture de la console et le tirage aléatoire se trouvent dans [src/Game.java](src/Game.java). Aucune dépendance externe.
